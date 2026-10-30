@@ -44,4 +44,4 @@ Commits:
 
 ## Video
 
-▶ [Watch the video](VIDEO_LINK)
+▶ [Watch the video](https://youtu.be/las_KGJYuSQ)
