@@ -15,9 +15,9 @@ kata1/
 ├── pom.xml
 ├── .gitignore
 └── src/main/java/
-    ├── Main.java                      # Entry point: only orchestrates the example
+    ├── Main.java                      
     └── software/ulpgc/
-        └── Person.java                # Domain class
+        └── Person.java                
 ```
 
 - **Base package:** `software.ulpgc`.
